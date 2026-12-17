@@ -13,16 +13,16 @@ public class OrderService {
     @Autowired
     private OrderRepository repository;
 
-    public Order addOrder(Order order){
-       return repository.save(order);
+    public Order addOrder(Order order) {
+        return repository.save(order);
     }
 
-    public List<Order> getOrders(){
+    public List<Order> getOrders() {
         return repository.findAll();
     }
 
-    public Order getOrderById(int id){
+    public Order getOrderById(int id) {
         return repository.findById(id)
-                .orElseThrow(()->new IllegalArgumentException("Invalid id : "+id));
+                .orElseThrow(() -> new IllegalArgumentException("Invalid id : " + id));
     }
 }

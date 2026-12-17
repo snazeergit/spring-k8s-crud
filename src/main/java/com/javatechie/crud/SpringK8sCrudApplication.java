@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SpringbootCrudK8sExampleApplication {
+public class SpringK8sCrudApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(SpringbootCrudK8sExampleApplication.class, args);
+		SpringApplication.run(SpringK8sCrudApplication.class, args);
 	}
 
 }
